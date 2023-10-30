@@ -1,7 +1,7 @@
-When a language tag is used in Serval for an engine or a corpus, it attempts to resolve to a fully compliant code of the form: {[ISO 639-3 Code](https://iso639-3.sil.org/code_tables/639/data)}_{[ISO 15924 code](https://en.wikipedia.org/wiki/ISO_15924)} so to have the optimal chance of matching a [FLORES-200 code](https://github.com/facebookresearch/flores/blob/main/nllb_seed/README.md) that NLLB-200 uses.
-1) If the language tag is not a compliant [IETF language tag](https://en.wikipedia.org/wiki/IETF_language_tag), that is of the form {language code}_{script_code(optional)}, use as-is and don't try to map it to the FLORES-200 codes.
+When a language tag is used in Serval for an engine or a corpus, it attempts to resolve to a fully compliant code of the form: `{[ISO 639-3 Code](https://iso639-3.sil.org/code_tables/639/data)}_{[ISO 15924 code](https://en.wikipedia.org/wiki/ISO_15924)}` so to have the optimal chance of matching a [FLORES-200 code](https://github.com/facebookresearch/flores/blob/main/nllb_seed/README.md) that NLLB-200 uses.
+1) If the language tag is not a compliant [IETF language tag](https://en.wikipedia.org/wiki/IETF_language_tag), that is of the form `{language code}_{script_code(optional)}`, use as-is and don't try to map it to the FLORES-200 codes.
 2) Parse out the language and script codes from the language tag
-3) Attempt to map the language short name to a ISO 639-3 code in this order:
+3) Attempt to map the `language code` to a ISO 639-3 code in this order:
     1) Using the following mapping for some unique language codes
         * ar -> arb
         * ms -> zsm
