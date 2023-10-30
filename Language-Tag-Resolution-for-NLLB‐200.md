@@ -13,5 +13,5 @@ When a `language_tag` is used in Serval for an engine or a corpus, it attempts t
 3) Try to find the correct script, that is, the ISO 15924 code.
     1) if the `script_code` is specified use that
     2) If the `language_code` is found in the `tag:` field in [langtags.json](https://raw.githubusercontent.com/sillsdev/libpalaso/master/SIL.WritingSystems/Resources/langtags.json), then use the corresponding `script:`.  Also, check for scripts using the back-mapping to 2 character language codes from the FieldWorks experience as above.
-    3) If there is no default or specified script, just use the original `language_tag` entirely
+    3) If there is no default or specified script, just use the original `language_tag`.
 4) Use the constructed `language_tag`: {ISO 639-3 Code}_{ISO 15924 code}.
