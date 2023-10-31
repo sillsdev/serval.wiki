@@ -14,6 +14,6 @@ The language tag is converted to a FLORES-200 code using the following algorithm
     4) If the language subtag is an [ISO-639-1 code](https://en.wikipedia.org/wiki/ISO_639-1), then convert it to the corresponding ISO 639-3 code. 
 4) Find the correct ISO 15924 script code:
     1) If the script subtag is specified, then use as-is.
-    2) Find the default script for a language tag by searching the SLDR [langtags.json](https://ldml.api.sil.org/index.html?query=langtags&ext=json) file. If the language tag or language subtag matches a tag in `tags` field of a language entry, then use the corresponding `script`.
+    2) Find the default script for a language tag by searching the SLDR [langtags.json](https://ldml.api.sil.org/index.html?query=langtags&ext=json) file. If the language tag or language subtag matches a tag in the `tags` field of a language entry, then use the corresponding `script` field.
 4) If an ISO 639-3 code or ISO 15924 code cannot be found, then use the language tag as the FLORES-200 code.
 5) Construct the FLORES-200 code from the ISO 639-3 language code and ISO 15924 script code: `{language}_{script}`.
