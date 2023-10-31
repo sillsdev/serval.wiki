@@ -4,7 +4,7 @@ The language tag is converted to a FLORES-200 code using the following algorithm
 1) Extract the language and script subtags from the language tag.
 3) Find the correct ISO 639-3 language code:
     1) If the language subtag is already an ISO 639-3 code, then use as-is.
-    2) If the language subtag is a macrolanguage, convert it to the closest ISO 639-3 code according to the following mapping:
+    2) If the language subtag is a macrolanguage, then convert it to the closest ISO 639-3 code according to the following mapping:
         * `ar` -> `arb`
         * `ms` -> `zsm`
         * `lv` -> `lvs`
