@@ -7,7 +7,7 @@ There are 3 sets of environments in Serval:
 
 These are set by the environment variable `ASPNETCORE_ENVIRONMENT` and control how the default settings for machine.py and also for Serval and Machine both work.
 
-Some potential settings to put into the JSON are:
+An example JSON file to override machine.py settings looks like the following:
 
 ``` json
 {
