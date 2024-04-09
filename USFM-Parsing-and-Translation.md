@@ -7,7 +7,9 @@ Serval seeks to mirror how Paratext parses and interprets USFM files, both by pr
   * Non-verse paths are identified by [localized instance #]:[USFM tag]
     * For example, the reference for the section header that occurs directly after MAT 1:1 would be represented as "MAT 1:1/1:s". 
   * Positions are 1-based (the position 0 is used when a position is not specified or unknown).
-  * Introductory material that occurs at the beginning of a book before the first verse is referenced by the "1:0" verse reference. Some non-verse text segments can be nested in another element.  For example, a table cell might be represented as "MAT 1:1/1:tr/1:tc1".
+  * Some non-verse text segments can be nested in another element.
+    * For example, a table cell might be represented as "MAT 1:1/1:tr/1:tc1".
+  * Introductory material that occurs at the beginning of a book before the first verse is referenced by the "1:0" verse reference.
 
 ## Translation of Scripture Texts
   When projects are read in, they are put in [original versification](https://github.com/sillsdev/serval/wiki/Versification-in-Serval). The source and target verse ranges are then merged with the other.  All text from the verse ranges (or ranges of segments) are put on the first verse or segment range.
