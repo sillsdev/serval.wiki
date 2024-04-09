@@ -2,13 +2,13 @@ Serval seeks to mirror how Paratext parses and interprets USFM files, both by pr
 
 ## Serval's Automatically Assigned Unique Identifiers for USFM
 * Unique Identifiers are generated to reference a specific text segment in a scripture text and act as a primary anchor point.
-* The reference is serialized in the following format: "[verse reference]/[path element 1]/[path element 2]/...". 
+* The reference is serialized in the following format: `[verse reference]/[path element 1]/[path element 2]/...`. 
   * Verse references follow the standard USFM identification and naming
-  * Non-verse paths are identified by [localized instance #]:[USFM tag]
-    * For example, the reference for the section header that occurs directly after MAT 1:1 would be represented as "MAT 1:1/1:s". 
+  * Non-verse paths are identified by `[localized instance #]:[USFM tag]`
+    * For example, the reference for the section header that occurs directly after MAT 1:1 would be represented as `MAT 1:1/1:s`.
   * Positions are 1-based (the position 0 is used when a position is not specified or unknown).
   * Some non-verse text segments can be nested in another element.
-    * For example, a table cell might be represented as "MAT 1:1/1:tr/1:tc1".
+    * For example, a table cell might be represented as `MAT 1:1/1:tr/1:tc1`.
   * Introductory material that occurs at the beginning of a book before the first verse is referenced by the "1:0" verse reference.
 
 ## Translation of Scripture Texts
