@@ -9,5 +9,8 @@ Serval seeks to mirror how Paratext parses and interprets USFM files, both by pr
   When projects are read in, they are put in [original versification](https://github.com/sillsdev/serval/wiki/Versification-in-Serval). The source and target verse ranges are then merged with the other.  All text from the verse ranges (or ranges of segments) are put on the first verse or segment range.
   
 ## Translation of Non-Scripture Texts
-  Non-scripture text is also translated
-
+  Non-scripture text within the USFM structure is also translated.  This includes:
+* Section Headers (any USFM paragraph type)
+* Footnotes, endnotes, etc.
+* Tables (USFM cells)
+* Note that tables and paragraphs will be stripped out when inside of a verse (segment) or a footnote.  Paragraph and table formatting will otherwise be preserved.
