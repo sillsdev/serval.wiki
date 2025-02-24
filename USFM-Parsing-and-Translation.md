@@ -16,7 +16,7 @@ Serval seeks to mirror how Paratext parses USFM files, both by providing support
 ## Verse Mapping and Versification
   When projects are read in, they are put in [original versification](https://github.com/sillsdev/serval/wiki/Versification-in-Serval). The source and target verse ranges are then merged with the other so that all translation and output USFM happens from the union of all verse ranges.
 
-## Catagorization of USFM markers
+## Categorization of USFM markers
 The USFM standard has multiple types of markers including: paragraph, character and note (among others).  These marker types do not always map to intended usage, especially when looking at translations.  This is how Serval (and the underlying machine library) interprets these markers:
 * ID, Chapter, Verse
   * Examples: \id \c \v
