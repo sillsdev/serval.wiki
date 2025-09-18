@@ -24,10 +24,10 @@ The USFM standard has multiple types of markers including: paragraph, character 
 * Non-Verse
   * Examples: \s1, \mt2, \p, \tr, \th1, \tr, \tc2, \esb, \esbe, etc. etc.
   * These are section headers, introductory material, tables, sidebars, etc.  They often sit outside of verses and are each translated separately.  Paragraphs and tables, if they occur in a verse, are treated as a paragraph instead of a non-verse marker.
-  * Note that tables and paragraphs will be stripped out when inside of a verse (segment) or a footnote.  Paragraph and table formatting will otherwise be preserved (**TODO - which is true?**)
+  * Note that tables and paragraphs will be stripped out when inside of a verse (segment) or a footnote.  Paragraph and table formatting will otherwise be preserved.
 * Reference
   * Examples: \r, \rem
-  * These markers are not translated as they will only contain references
+  * These markers are not translated as they will only contain references or remarks.
 * Paragraph
   * Examples: \q1, \q2, \p, etc.
   * These markers signify the break-up of verse text, primarily as paragraphs and as poetry formatting.  For AI drafting, the paragraph markers are removed and the entire verse's text is translated in one piece. 
@@ -39,7 +39,7 @@ The USFM standard has multiple types of markers including: paragraph, character 
   * These occur within an Embed and demarcate a new part of the Embed.
 * NoteText
   * Examples: \ft
-  * This is the only part of an embed that will be translated.  All other EmbedParts (\fr, \xta, etc.) will be passed through.
+  * All NoteText and EmbedParts (\fr, \xta, etc.) will be passed through and left untranslated.
 * Nested
   * Examples: any EmbedPart marker within a NoteText that begins with a "\+", such as \+xt
   * This will be treated as an embed "nested" in an "embed"
