@@ -15,11 +15,6 @@ Try to resolve all spelling issues by adding new entries into the settings.json 
 ## No warnings on builds
 The `.editorconfig` file specifies many of the naming conventions and formatting checks.  All of the warnings should be resolved.  Projects are set to fail if there are warnings on builds.
 
-# Accumulated wisdom - fodder for code reviews
-
-## Microservice decisions
-* Don't access other component's models directly, but use MassTransit consumer/producers and contracts to pass messages between, say, Serval.DataFiles and Serval.Translation.
-
 ## Database updates
 * If a new field has to be added to a model file (that is stored in a MongoDB) ask yourself:
   * If the field can legitimately be null in the future, make the field nullable
