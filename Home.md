@@ -1,1 +1,1 @@
-Welcome to the serval wiki!
+Welcome to the Serval wiki!
